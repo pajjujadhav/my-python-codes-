@@ -1,0 +1,30 @@
+balance=100
+while True:
+    print("Chek")
+    print("Deposit")
+    print("withdraw")
+    print("logout")
+    value=input("Enter the operation")
+    if(value=="check"):
+        print(f"Your bank balance is{balance}")
+        continue
+    elif(value=="deposite"):
+        amount=int(input("Enter the amound to be deposited:"))
+        balance+=amount
+        print(f"You have deposited {amount} and Your bank balance is{balance}")
+        continue
+    elif(value=="withdraw"):
+        amount=int(input("Enter the amount to be withdraw"))
+        if(balance>amount):
+            balance-=amount
+            print(f"You have withdrawed {amount} and Your bank balance is {balance}")
+            continue
+        else:
+            print("Insufficient balance")
+            continue
+    elif value=="logout":
+        print("Exited from the atm")
+        continue
+    else:
+        print("Wrong operation")
+        break

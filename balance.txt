@@ -1,0 +1,17 @@
+balance=100
+value=input("Enter the operation")
+if(value=="check"):
+    print(f"Your bank balance is{balance}")
+elif(value=="deposite"):
+    amount=int(input("Enter the amound to be deposited:"))
+    balance+=amount
+    print("You have deposited ",amount," and Your bank balance is",balance)
+elif(value=="withdraw"):
+    amount=int(input("Enter the amount to be withdraw"))
+    if(balance>amount):
+        balance-=amount
+        print(f"You have withdrawed {amount} and Your bank balance is {balance}")
+    else:
+        print("Insufficient balance")
+else:
+    print("Wrong operation")

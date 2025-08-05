@@ -1,0 +1,14 @@
+units=int(input("Enter the units"))
+bill=0
+if units<=100:
+    bill=units*5
+elif units>100 and units<=200:
+    bill=500+(units-100)*7
+else:
+    bill=1200+(units-200)*10
+bill+=100
+if bill>=550:
+    bill=bill+bill*.18
+    print(f"Your total bill is {bill}")
+else:
+    print(f"Your bill is{bill}")

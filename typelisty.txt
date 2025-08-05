@@ -1,0 +1,18 @@
+int_list=[]
+str_list=[]
+flo_list=[]
+bool_list=[]
+list=[1,2,3,"A","B","C",11.1,1.21,35.13,True,False]
+for i in list:
+    if type(i)==int:
+        int_list.append(i)
+    elif type(i)==float:
+        flo_list.append(i)
+    elif type(i)==str:
+        str_list.append(i)
+    else:
+        bool_list.append(i)
+print("Integer list=",int_list)
+print("Floating list=",flo_list)
+print("String list=",str_list)
+print("Boolean list=",bool_list)

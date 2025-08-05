@@ -1,0 +1,7 @@
+i=["a","b","c","d","e"]
+str=input("Enter the string you want to check:")
+print(str in li)
+if(str in li):
+    print(f"{str} in list ")
+else:
+    print(f"{str} is not in the list")
